@@ -1,0 +1,3 @@
+Welcome to the History wiki!
+
+This repo i'm create as a solution a job interview in Bigdata , it just generates an array of 100 random numbers and repeats it periodically. The task was to add only those arrays that did not exist and do it quickly. I decided this using the xhash algorithm, and the function written in C goes through everything, the main cycle of the program is parallelized into several threads and graphical acceleration is used if there is, system information about the computer and ETA is also shown...
